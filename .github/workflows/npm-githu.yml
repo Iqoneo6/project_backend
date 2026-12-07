@@ -1,4 +1,4 @@
-name: Project_Backend
+name: Project_backend
 
 on:
   push:

@@ -21,6 +21,9 @@ jobs:
     - name: Install dependencies
       run: npm install 
 
+     - name: sourcemovement
+       run: sudo cp -r /home/ubuntu/project-backend/project-backend/project_backend/project_backend/ * /var/www/html/backend
+
    #    # Start PM2 application
    #  - name: Start PM2 application
    #    run: pm2 start ecosystem.config.js --env production

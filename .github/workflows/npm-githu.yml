@@ -22,8 +22,8 @@ jobs:
         run: npm install
 
       - name: Source Movement
-        run: |
-          sudo cp -r /home/ubuntu/project-backend/project-backend/project_backend/project_backend/* /var/www/html/backend/
+        run: 
+          sudo cp -r /home/ubuntu/project-backend/project-backend/project_backend/project_backend/ * /var/www/html/backend/
 
       - name: Start PM2 application
         run: pm2 start ecosystem.config.js --env production
